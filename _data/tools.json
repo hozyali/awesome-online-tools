@@ -5187,6 +5187,14 @@
     "featured": false
   },
   {
+    "name": "PlanMyPour",
+    "url": "https://planmypour.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free DIY material calculators for concrete, gravel, mulch, deck, fence, flooring, sod and dumpster sizing, with quantities, waste allowances and cost estimates.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
